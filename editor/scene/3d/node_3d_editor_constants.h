@@ -57,7 +57,7 @@ constexpr int GIZMO_HIGHLIGHT_AXIS_TRACKBALL = 16;
 constexpr real_t ZOOM_FREELOOK_INDICATOR_DELAY_S = 1.5;
 
 constexpr real_t MIN_Z = 0.01;
-constexpr real_t MAX_Z = 1000000.0;
+constexpr real_t MAX_Z = 1.0e12;  // 1000000.0
 
 constexpr real_t MIN_FOV = 0.01;
 constexpr real_t MAX_FOV = 179;
